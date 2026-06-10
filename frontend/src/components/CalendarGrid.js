@@ -25,12 +25,12 @@ export default function CalendarGrid({
   isSelected
 }) {
   return (
-    <div className="glass p-6">
+    <div className="glass p-3 md:p-6">
       {/* Calendar Header */}
       <div className="flex items-center justify-between mb-6">
         <div>
           <h2 
-            className="text-2xl font-bold text-[#E0E0E0] font-cinzel"
+            className="text-xl md:text-2xl font-bold text-[#E0E0E0] font-cinzel"
             style={{ fontFamily: 'Cinzel, serif' }}
           >
             {getFrenchMonthName(currentDate.getMonth())} {currentDate.getFullYear()}
@@ -149,9 +149,10 @@ export default function CalendarGrid({
         {['Dim', 'Lun', 'Mar', 'Mer', 'Jeu', 'Ven', 'Sam'].map((day) => (
           <div 
             key={day}
-            className="text-center text-[#505050] text-xs uppercase tracking-wider py-2 font-medium"
+            className="text-center text-[#505050] text-[10px] md:text-xs uppercase tracking-wider py-1 md:py-2 font-medium truncate"
           >
-            {day}
+            <span className="hidden sm:inline">{day}</span>
+            <span className="sm:hidden">{day.charAt(0)}</span>
           </div>
         ))}
       </div>
@@ -174,7 +175,7 @@ export default function CalendarGrid({
                 <div
                   onClick={() => handleDateClick(dayData)}
                   className={`
-                    min-h-[90px] p-2 flex flex-col border rounded-xl transition-all duration-300
+                    min-h-[60px] md:min-h-[90px] p-1 md:p-2 flex flex-col border rounded-xl transition-all duration-300
                     ${!dayData ? 'bg-transparent border-transparent cursor-default' : 'cursor-pointer border-white/5 hover:border-[#D4AF37]/50 bg-white/5 hover:-translate-y-1 hover:shadow-[0_4px_15px_rgba(212,175,55,0.15)]'}
                     ${todayCheck ? 'ring-2 ring-[#D4AF37] bg-[#D4AF37]/10 border-[#D4AF37]' : ''}
                     ${selected && !todayCheck ? 'bg-[#D4AF37]/5 border-[#D4AF37]/50' : ''}
@@ -188,7 +189,7 @@ export default function CalendarGrid({
                       {/* Gregorian day number - TOP */}
                       <div className="flex items-center justify-between">
                         <span className={`
-                          text-xl font-bold
+                          text-sm md:text-xl font-bold
                           ${todayCheck ? 'text-[#D4AF37]' : 'text-[#E0E0E0]'}
                         `}>
                           {dayData.day}
@@ -220,15 +221,15 @@ export default function CalendarGrid({
                       {/* Kamite date */}
                       <div 
                         className={`
-                          mt-1 px-1.5 py-1 text-center
+                          mt-1 px-1 py-0.5 md:px-1.5 md:py-1 text-center rounded
                           ${todayCheck ? 'bg-[#D4AF37]/30' : 'bg-[#D4AF37]/10'}
                         `}
                       >
                         <span className={`
-                          text-xs font-medium block
+                          text-[10px] md:text-xs font-medium block truncate
                           ${todayCheck ? 'text-[#F4D06F]' : 'text-[#D4AF37]'}
                         `}>
-                          {dayData.kamite.day} {kamiteMonthAbbr}
+                          {dayData.kamite.day} <span className="hidden md:inline">{kamiteMonthAbbr}</span>
                         </span>
                       </div>
                     </>

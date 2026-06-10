@@ -19,8 +19,8 @@ export default function DateBanner({
 }) {
   return (
     <div className="bg-[#050505]/40 backdrop-blur-md border-b border-[#D4AF37]/20 relative z-10">
-      <div className="max-w-7xl mx-auto px-6 py-6">
-        <div className="flex flex-col md:flex-row items-center justify-between gap-6">
+      <div className="max-w-7xl mx-auto px-4 md:px-6 py-4 md:py-6">
+        <div className="flex flex-col md:flex-row items-center justify-between gap-4 md:gap-6">
           {/* Gregorian Today */}
           <div className="text-center md:text-left">
             <p className="text-[#505050] text-xs uppercase tracking-wider mb-1">Aujourd'hui - Calendrier Grégorien</p>
@@ -36,8 +36,7 @@ export default function DateBanner({
 
           {/* Kamite Today */}
           <div 
-            className="p-4 md:p-6 glass gold-border text-center flex-shrink-0"
-            style={{ minWidth: '320px' }}
+            className="p-4 md:p-6 glass gold-border text-center flex-shrink-0 w-full md:w-auto md:min-w-[320px]"
             data-testid="today-kamite-banner"
           >
             <p className="text-[#D4AF37] text-xs uppercase tracking-[0.2em] mb-2">

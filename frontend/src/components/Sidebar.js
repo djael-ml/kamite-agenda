@@ -46,7 +46,7 @@ export default function Sidebar({
   return (
     <div className="lg:col-span-4 space-y-6">
       {/* Selected Date Info */}
-      <div className="glass p-6 gold-border">
+      <div className="glass p-4 md:p-6 gold-border">
         <div className="flex items-center justify-between mb-4">
           <h3 
             className="text-lg font-bold text-[#E0E0E0] font-cinzel"
@@ -236,7 +236,7 @@ export default function Sidebar({
       </div>
 
       {/* Kamite Months Overview */}
-      <div className="glass p-6">
+      <div className="glass p-4 md:p-6">
         <div className="flex items-center justify-between mb-4">
           <h3 
             className="text-lg font-bold text-[#E0E0E0] font-cinzel"

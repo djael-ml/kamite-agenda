@@ -81,11 +81,11 @@ export default function Landing() {
         <main className="flex-grow">
           {/* Hero Section */}
           <section
-            className="px-6 md:px-12 py-20 md:py-32"
+            className="px-4 md:px-12 py-12 md:py-32"
             aria-labelledby="hero-title"
           >
             <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
-              <div className="stagger-children">
+              <div className="stagger-children text-center md:text-left">
                 <p
                   className="text-[#D4AF37] uppercase tracking-[0.3em] text-sm mb-4"
                   aria-hidden="true"
@@ -94,7 +94,7 @@ export default function Landing() {
                 </p>
                 <h1
                   id="hero-title"
-                  className="text-4xl md:text-5xl lg:text-6xl font-bold text-[#E0E0E0] mb-6 leading-tight"
+                  className="text-3xl md:text-5xl lg:text-6xl font-bold text-[#E0E0E0] mb-6 leading-tight"
                   style={{ fontFamily: "Cinzel, serif" }}
                 >
                   Synchronisez le Temps
@@ -106,17 +106,17 @@ export default function Landing() {
                   <Sun className="w-4 h-4" />
                   Année Kamite {currentKamiteYear}
                 </div>
-                <p className="text-[#A0A0A0] text-lg mb-8 max-w-xl">
+                <p className="text-[#A0A0A0] text-base md:text-lg mb-8 max-w-xl mx-auto md:mx-0">
                   Découvrez l'ancien calendrier égyptien de 365 jours. Nous
                   sommes actuellement en l'an{" "}
                   <span className="text-[#D4AF37] font-bold">{currentKamiteYear}</span> du
                   calendrier Kamite. Synchronisez vos événements avec Google
                   Agenda.
                 </p>
-                <div className="flex flex-wrap gap-4">
+                <div className="flex flex-col sm:flex-row justify-center md:justify-start gap-4">
                   <Button
                     onClick={handleGetStarted}
-                    className="btn-gold px-8 py-4 text-lg"
+                    className="btn-gold px-8 py-4 text-lg w-full sm:w-auto"
                     data-testid="hero-get-started-btn"
                   >
                     Accéder à l'agenda
@@ -128,7 +128,7 @@ export default function Landing() {
                         .getElementById("about")
                         ?.scrollIntoView({ behavior: "smooth" })
                     }
-                    className="btn-outline-gold px-8 py-4 text-lg"
+                    className="btn-outline-gold px-8 py-4 text-lg w-full sm:w-auto"
                     data-testid="hero-learn-more-btn"
                   >
                     En savoir plus
