@@ -1,0 +1,165 @@
+{
+  "identity": {
+    "name": "KamiteSync",
+    "persona": "E1 - The Anti-AI Designer",
+    "mission": "Create a bridge between ancient wisdom and modern technology through a synchronized calendar system.",
+    "tone": "Monumental, Mystical, Precise, Modern",
+    "target_audience": "African diaspora, history enthusiasts, cultural explorers"
+  },
+  "typography": {
+    "headings": {
+      "font_family": "Cinzel, serif",
+      "weights": ["400", "700", "900"],
+      "usage": "Main titles, month names, season names, monumental text",
+      "letter_spacing": "tracking-tight"
+    },
+    "body": {
+      "font_family": "Manrope, sans-serif",
+      "weights": ["300", "400", "500", "600"],
+      "usage": "Calendar dates, event details, UI elements, buttons",
+      "letter_spacing": "tracking-normal"
+    },
+    "mono": {
+      "font_family": "JetBrains Mono, monospace",
+      "usage": "Time displays, numerical data, coordinates"
+    }
+  },
+  "colors": {
+    "palette": {
+      "background": {
+        "default": "#050505",
+        "paper": "#0A0A0A",
+        "card": "#121212",
+        "overlay": "rgba(5, 5, 5, 0.8)"
+      },
+      "primary": {
+        "gold": "#D4AF37",
+        "gold_dim": "#8A7120",
+        "gold_light": "#F4D06F"
+      },
+      "secondary": {
+        "terracotta": "#C04000",
+        "ochre": "#CC7722",
+        "clay": "#A0522D"
+      },
+      "accent": {
+        "nile_green": "#2E8B57",
+        "lapis_blue": "#1B4D89",
+        "papyrus": "#F0E68C"
+      },
+      "text": {
+        "primary": "#E0E0E0",
+        "secondary": "#A0A0A0",
+        "muted": "#505050",
+        "inverse": "#050505"
+      },
+      "status": {
+        "success": "#2E8B57",
+        "warning": "#D4AF37",
+        "error": "#C04000",
+        "info": "#1B4D89"
+      }
+    },
+    "gradients": {
+      "gold_rush": "linear-gradient(135deg, #D4AF37 0%, #8A7120 100%)",
+      "nile_depths": "linear-gradient(180deg, #050505 0%, #1B4D89 100%)",
+      "desert_dusk": "linear-gradient(90deg, #C04000 0%, #0A0A0A 100%)"
+    }
+  },
+  "visual_enhancers": {
+    "textures": {
+      "papyrus_dark": "url('https://images.unsplash.com/photo-1734357288506-5271d99f306c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxlZ3lwdGlhbiUyMHBhcHlydXMlMjB0ZXh0dXJlJTIwZGFya3xlbnwwfHx8fDE3NzAwNTE4NTN8MA&ixlib=rb-4.1.0&q=85')",
+      "stone_grain": "noise(0.5)",
+      "geometric_overlay": "linear-gradient(45deg, rgba(212, 175, 55, 0.05) 25%, transparent 25%, transparent 50%, rgba(212, 175, 55, 0.05) 50%, rgba(212, 175, 55, 0.05) 75%, transparent 75%, transparent)"
+    },
+    "borders": {
+      "gold_trim": "1px solid rgba(212, 175, 55, 0.3)",
+      "glow": "0 0 15px rgba(212, 175, 55, 0.1)"
+    },
+    "shadows": {
+      "deep": "0 10px 30px -10px rgba(0, 0, 0, 0.8)",
+      "gold_glow": "0 0 20px rgba(212, 175, 55, 0.15)"
+    }
+  },
+  "layout": {
+    "grid_system": "Bento Grid (CSS Grid)",
+    "spacing": {
+      "container_padding": "p-6 md:p-12",
+      "gap": "gap-6 md:gap-8",
+      "section_spacing": "py-20"
+    },
+    "containers": {
+      "dashboard": "grid grid-cols-1 md:grid-cols-12 gap-6",
+      "calendar_wrapper": "col-span-12 lg:col-span-8",
+      "sidebar": "col-span-12 lg:col-span-4"
+    }
+  },
+  "components": {
+    "buttons": {
+      "primary": "bg-[#D4AF37] text-[#050505] hover:bg-[#F4D06F] font-bold rounded-none uppercase tracking-widest transition-all duration-300",
+      "secondary": "border border-[#D4AF37] text-[#D4AF37] hover:bg-[#D4AF37] hover:text-[#050505] rounded-none uppercase tracking-widest transition-all duration-300",
+      "ghost": "text-[#A0A0A0] hover:text-[#E0E0E0] hover:bg-white/5"
+    },
+    "cards": {
+      "base": "bg-[#121212] border border-white/10 p-6 relative overflow-hidden group hover:border-[#D4AF37]/30 transition-colors duration-300",
+      "glass": "bg-black/40 backdrop-blur-xl border border-white/10"
+    },
+    "inputs": {
+      "base": "bg-[#0A0A0A] border border-white/10 focus:border-[#D4AF37] text-[#E0E0E0] rounded-none h-12 px-4"
+    },
+    "calendar_cell": {
+      "base": "aspect-square flex flex-col items-center justify-center border border-white/5 hover:bg-white/5 transition-colors cursor-pointer relative",
+      "active": "bg-[#D4AF37]/10 border-[#D4AF37]",
+      "today": "ring-1 ring-[#D4AF37] text-[#D4AF37]",
+      "event_dot": "w-1.5 h-1.5 rounded-full bg-[#C04000] mt-1"
+    }
+  },
+  "image_urls": {
+    "hero_background": "https://images.unsplash.com/photo-1657206456333-a98e712df1a6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxhbmNpZW50JTIwZWd5cHQlMjBweXJhbWlkcyUyMG5pZ2h0JTIwbWluaW1hbGlzdHxlbnwwfHx8fDE3NzAwNTE4NzB8MA&ixlib=rb-4.1.0&q=85",
+    "texture_papyrus": "https://images.unsplash.com/photo-1734357288506-5271d99f306c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwxfHxlZ3lwdGlhbiUyMHBhcHlydXMlMjB0ZXh0dXJlJTIwZGFya3xlbnwwfHx8fDE3NzAwNTE4NTN8MA&ixlib=rb-4.1.0&q=85",
+    "nile_night": "https://images.unsplash.com/photo-1761351108511-661ab43bbe0c?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjAzMjh8MHwxfHNlYXJjaHwyfHxuaWxlJTIwcml2ZXIlMjBuaWdodCUyMHN0YXJzfGVufDB8fHx8MTc3MDA1MTg2NXww&ixlib=rb-4.1.0&q=85",
+    "pattern_geometric": "https://images.unsplash.com/photo-1759267190465-d9d815815b76?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODd8MHwxfHNlYXJjaHwxfHxnb2xkZW4lMjBnZW9tZXRyaWMlMjBhZnJpY2FuJTIwcGF0dGVybiUyMGJsYWNrJTIwYmFja2dyb3VuZHxlbnwwfHx8fDE3NzAwNTE4NjB8MA&ixlib=rb-4.1.0&q=85"
+  },
+  "kamite_data": {
+    "current_year": 6262,
+    "seasons": [
+      { "name": "Akhet", "meaning": "Inundation", "color": "#1B4D89", "months": ["Thot", "Phaophi", "Athyr", "Khoiak"] },
+      { "name": "Peret", "meaning": "Emergence", "color": "#2E8B57", "months": ["Tybi", "Mekhir", "Phamenoth", "Pharmouthi"] },
+      { "name": "Shemu", "meaning": "Harvest", "color": "#C04000", "months": ["Pakhons", "Payni", "Epiphi", "Mesorê"] }
+    ],
+    "epagomenal_days": ["Osiris", "Horus", "Set", "Isis", "Nephthys"]
+  },
+  "instructions_to_main_agent": [
+    "Implement a strict Dark Mode. No white backgrounds.",
+    "Use 'Cinzel' font for all headings to give a monumental feel.",
+    "Use 'Manrope' for body text for readability.",
+    "The Dashboard should show Gregorian and Kamite calendars side-by-side or toggleable.",
+    "Use the 'texture_papyrus' as a subtle background overlay with low opacity (5-10%) on the main dashboard container.",
+    "Buttons should be rectangular and sharp (rounded-none) to mimic stone blocks.",
+    "Use Gold (#D4AF37) for primary actions and active states.",
+    "Ensure the 5 Epagomenal days are handled as a special '13th month' or a separate section after Mesorê.",
+    "Sync with Google Calendar requires a 'Connect' button that uses the Gold Gradient.",
+    "Do not use purple or standard blue. Use Nile Blue (#1B4D89) if blue is needed.",
+    "All interactive elements must have data-testid attributes."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy",
+    "Use glass-morphism effects with backdrop filters (12-24px blur)",
+    "You MUST NOT apply universal transition. Eg: transition: all. This results in breaking transforms. Always add transitions for specific interactive elements like button, input excluding transforms",
+    "You MUST NOT center align the app container, ie do not add .App { text-align: center; } in the css file. This disrupts the human natural reading flow of text",
+    "Always use modern button styles like pill-shaped, or sharp button with interaction animations & color relevant to the app style",
+    "NEVER: use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯📚🎭🎬🎪🎉🎊🎁🎀🎂🍰🎈🎨🎰💰💵💳🏦💎🪙💸🤑📊📈📉💹🔢🏆🥇 etc for icons.",
+    "Every interaction needs micro-animations - hover states, transitions, parallax effects, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "Subtle grain textures, noise overlays, custom cursors, selection states, and loading animations: separates good from extraordinary.",
+    "Main agent relies on these image URLs. Missing categories (especially sponsor logos) = main agent will use placeholder text which is FORBIDDEN",
+    "Prioritize using pre-existing components from src/components/ui when applicable",
+    "Create new components that match the style and conventions of existing components when needed",
+    "Examine existing components to understand the project's component patterns before creating new ones",
+    "Components MUST use named exports (export const ComponentName = ...)",
+    "Pages MUST use default exports (export default function PageName() {...})",
+    "Use 'sonner' for toasts. Sonner component are located in /app/src/components/ui/sonner.tsx"
+  ]
+}
