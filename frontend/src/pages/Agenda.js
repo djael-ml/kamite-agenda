@@ -375,15 +375,15 @@ export default function Agenda() {
         />
 
         {/* Header */}
-        <header className="px-6 py-4 border-b border-white/5 bg-[#050505]/80 backdrop-blur-md sticky top-0 z-50">
-          <div className="max-w-7xl mx-auto flex items-center justify-between">
-            <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigate('/')}>
+        <header className="sticky top-0 z-50 backdrop-blur-md bg-[#050505]/80 border-b border-white/5 px-4 md:px-6 py-4 flex-none">
+          <div className="max-w-7xl mx-auto flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2 md:gap-3 cursor-pointer flex-shrink-0" onClick={() => navigate('/')}>
               <img
                 src="/logo.png"
                 alt="Kamit Agenda"
-                className="w-10 h-10 object-contain"
+                className="w-8 h-8 md:w-10 md:h-10 object-contain"
               />
-              <div>
+              <div className="hidden sm:block">
                 <span className="font-bold text-[#E0E0E0] text-lg font-cinzel" style={{ fontFamily: 'Cinzel, serif' }}>
                   Kamit Agenda
                 </span>
@@ -391,13 +391,13 @@ export default function Agenda() {
               </div>
             </div>
             
-            <div className="flex items-center gap-3">
+            <div className="flex items-center gap-2 md:gap-3">
 
 
               {/* Sync navigation button */}
               <Button 
                 onClick={() => navigate('/sync')}
-                className="flex items-center gap-2 px-4 py-2 bg-[#1B4D89]/10 border border-[#1B4D89]/50 text-[#E0E0E0] hover:bg-[#1B4D89]/20 hover:border-[#1B4D89] transition-colors rounded-none"
+                className="flex items-center gap-2 px-3 md:px-4 py-2 bg-[#1B4D89]/10 border border-[#1B4D89]/50 text-[#E0E0E0] hover:bg-[#1B4D89]/20 hover:border-[#1B4D89] transition-colors rounded-none"
                 data-testid="sync-agendas-btn"
               >
                 <CalendarIcon className="w-4 h-4 text-[#D4AF37]" />
@@ -407,7 +407,7 @@ export default function Agenda() {
               {/* Celebrations config button */}
               <Button 
                 onClick={() => setShowCelebrationsModal(true)}
-                className="flex items-center gap-2 px-4 py-2 bg-[#D4AF37]/10 border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/20 hover:border-[#D4AF37] transition-colors rounded-none"
+                className="flex items-center gap-2 px-3 md:px-4 py-2 bg-[#D4AF37]/10 border border-[#D4AF37]/50 text-[#D4AF37] hover:bg-[#D4AF37]/20 hover:border-[#D4AF37] transition-colors rounded-none"
                 data-testid="celebrations-btn"
               >
                 <Sparkles className="w-4 h-4" />
@@ -424,7 +424,7 @@ export default function Agenda() {
               <Button
                 onClick={() => navigate('/')}
                 variant="ghost"
-                className="text-[#A0A0A0] hover:text-[#E0E0E0] hover:bg-white/5 rounded-none text-sm px-3 py-2"
+                className="text-[#A0A0A0] hover:text-[#E0E0E0] hover:bg-white/5 rounded-none text-sm px-2 md:px-3 py-2 hidden sm:flex"
                 data-testid="landing-btn"
               >
                 Accueil

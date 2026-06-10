@@ -203,21 +203,21 @@ export default function Sync() {
       />
 
       {/* Header */}
-      <header className="sticky top-0 z-50 backdrop-blur-md bg-[#050505]/80 border-b border-white/5 px-6 py-4 md:px-12 flex-none">
-        <nav className="flex items-center justify-between max-w-7xl mx-auto">
+      <header className="sticky top-0 z-50 backdrop-blur-md bg-[#050505]/80 border-b border-white/5 px-4 md:px-12 py-4 flex-none">
+        <nav className="flex items-center justify-between max-w-7xl mx-auto gap-4">
           <div className="flex items-center gap-3 cursor-pointer" onClick={() => navigate('/')}>
             <img
               src="/logo.png"
               alt="Kamit Agenda"
               className="w-10 h-10 object-contain drop-shadow-[0_0_15px_rgba(212,175,55,0.5)]"
             />
-            <span className="font-cinzel text-xl font-bold text-[#E0E0E0]" style={{ fontFamily: "Cinzel, serif" }}>
+            <span className="hidden sm:inline font-cinzel text-xl font-bold text-[#E0E0E0]" style={{ fontFamily: "Cinzel, serif" }}>
               Kamit Agenda
             </span>
           </div>
-          <Button onClick={handleBackToAgenda} className="btn-outline-gold px-6 py-2 flex items-center gap-2">
+          <Button onClick={handleBackToAgenda} className="btn-outline-gold px-3 md:px-6 py-2 flex items-center gap-2">
             <ArrowLeft className="w-4 h-4" />
-            Retour à l'agenda
+            <span className="hidden sm:inline">Retour à l'agenda</span>
           </Button>
         </nav>
       </header>

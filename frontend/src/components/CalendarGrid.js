@@ -27,7 +27,7 @@ export default function CalendarGrid({
   return (
     <div className="glass p-3 md:p-6">
       {/* Calendar Header */}
-      <div className="flex items-center justify-between mb-6">
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6">
         <div>
           <h2 
             className="text-xl md:text-2xl font-bold text-[#E0E0E0] font-cinzel"
@@ -76,10 +76,11 @@ export default function CalendarGrid({
           
           <Button 
             onClick={goToToday}
-            className="btn-outline-gold px-4 py-2 text-sm rounded-none"
+            className="btn-outline-gold px-2 md:px-4 py-2 text-xs md:text-sm rounded-none"
             data-testid="today-btn"
           >
-            Aujourd'hui
+            <span className="hidden sm:inline">Aujourd'hui</span>
+            <span className="sm:hidden">Auj.</span>
           </Button>
           <Button 
             onClick={goToPreviousMonth}
